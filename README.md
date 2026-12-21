@@ -1,2 +1,3 @@
 # Deposito-Borroni
-Yuri Borroni borroniyuri@gmail.com
+
+Daily Python exercises from the Data Intelligence Specialist course.
